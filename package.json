@@ -1,0 +1,58 @@
+{
+  "name": "lodestar-sdk",
+  "version": "0.1.0",
+  "description": "Lodestar backend SDK with direct PostgreSQL access",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest --runInBand",
+    "test:unit": "jest --runInBand test",
+    "test:integration": "RUN_INTEGRATION=1 jest --runInBand test/integration",
+    "test:watch": "jest --watch",
+    "typecheck": "tsc --noEmit",
+    "db:seed": "ts-node scripts/seed-db.ts",
+    "generate:entities": "ts-node scripts/generate-entities-from-schema.ts",
+    "parity:report": "ts-node scripts/feature-parity-report.ts",
+    "example:create-order": "ts-node examples/create-order.ts",
+    "example:get-app": "ts-node examples/get-app.ts",
+    "example:get-order": "ts-node examples/get-order.ts",
+    "example:auth": "ts-node examples/auth-register-login.ts",
+    "example:discount": "ts-node examples/discount-redeem.ts",
+    "examples:develop": "npm run example:create-order && npm run example:get-order && npm run example:auth && npm run example:discount"
+  },
+  "keywords": [
+    "lodestar",
+    "sdk",
+    "typeorm",
+    "postgres"
+  ],
+  "author": "Urfit Tech",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.3",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.18.0",
+    "reflect-metadata": "^0.2.2",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.28",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.2.3",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,78 @@
+# Feature Parity Report
+
+- backend controllers: 54
+- server modules: 47
+- sdk services: 10
+- missing domains (approx): 70
+
+## Missing Domains (Approximate)
+- activityticket
+- admin
+- ai
+- application
+- appointmentplan
+- atome
+- calendar
+- call
+- caller
+- card
+- checkout
+- coin
+- coupon
+- cw
+- definition
+- device
+- equity
+- estimator
+- event
+- feed
+- groupbuyprogram
+- info
+- invoice
+- lead
+- line
+- lock
+- mailer
+- mailerprogramplan
+- mailverificationcode
+- media
+- member
+- merchandise
+- merchandisespec
+- meta
+- oauth2
+- paymentgateway
+- paypal
+- permission
+- physical
+- podcastplan
+- podcastprogram
+- postgres
+- product
+- program-package
+- programpackageplan
+- programplan
+- project
+- projectplan
+- report
+- runner
+- sharingcode
+- sms
+- social
+- spgateway
+- swagger-config
+- sys
+- table_log
+- tappay
+- task
+- tasker
+- token
+- tracking
+- trigger_switchboard
+- usage
+- utility
+- vendor
+- video
+- voucher
+- voucherplan
+- webhook
